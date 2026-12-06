@@ -18,3 +18,9 @@ normal Solr/Qdrant/remote-embedding execution remain distinct gates. Canonical
 publication follows accepted source and clean main; RAG selects a new base only
 in its own qualified source release. No active application/base tag changes are
 part of this discovery checkpoint. Preserve existing base/artifacts for rollback.
+
+Both actual candidate platforms pass Python/Torch ELF62/183, CPU-only tensor math,
+all ten dependency imports and pip check. No models or network used. ARM is QEMU;
+downstream native Stage and RAG workflows remain gates. Direct package versions
+and Python3.12.13 match observed deployment; transitive resolution is qualified
+per artifact rather than assumed byte-identical. See ENV-11-candidate-qualification.json.

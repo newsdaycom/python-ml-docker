@@ -1,4 +1,3 @@
-# CPU-only PyTorch is installed from the PyTorch CPU wheel index in the Dockerfile.
-# Keep this file torch-only so pip never searches the PyTorch index for packages
-# that only exist on PyPI.
-torch
+# Observed deployed CPU release; +cpu prevents CUDA/GPU wheel selection.
+# Official CPU index publishes this version for both Linux architectures.
+torch==2.11.0+cpu
