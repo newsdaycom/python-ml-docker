@@ -1,0 +1,57 @@
+{
+  "image": "newsday/python-ml-base:cpu-env11-native-qual-202612060720",
+  "startedAtUtc": "2026-12-06T07:37:03.799691+00:00",
+  "platforms": {
+    "amd64": {
+      "checks": {
+        "architecture": "amd64",
+        "pythonElfMachine": 62,
+        "torchElfMachine": 62,
+        "python": "3.12.13",
+        "torch": "2.11.0+cpu",
+        "cpuTensorOperation": true,
+        "cudaRuntimeAbsent": true,
+        "dependencyImports": 10,
+        "pipCheckPassed": true,
+        "modelDownloaded": false,
+        "networkRequired": false
+      },
+      "execution": "native host"
+    },
+    "arm64": {
+      "checks": {
+        "architecture": "arm64",
+        "pythonElfMachine": 183,
+        "torchElfMachine": 183,
+        "python": "3.12.13",
+        "torch": "2.11.0+cpu",
+        "cpuTensorOperation": true,
+        "cudaRuntimeAbsent": true,
+        "dependencyImports": 10,
+        "pipCheckPassed": true,
+        "modelDownloaded": false,
+        "networkRequired": false
+      },
+      "execution": "QEMU; downstream native Stage remains required"
+    }
+  },
+  "deployedBaseline": {
+    "python": "3.12.13",
+    "elfMachine": 62,
+    "distribution": "PRETTY_NAME=\"Debian GNU/Linux 13 (trixie)\"\nNAME=\"Debian GNU/Linux\"\nVERSION_ID=\"13\"\nVERSION=\"13 (trixie)\"\nVERSION_CODENAME=trixie\nDEBIAN_VERSION_FULL=13.4\nID=debian\nHOME_URL=\"https://www.debian.org/\"\nSUPPORT_URL=\"https://www.debian.org/support\"\nBUG_REPORT_URL=\"https://bugs.debian.org/\"\n",
+    "packages": {
+      "torch": "2.11.0+cpu",
+      "sentence-transformers": "5.6.0",
+      "transformers": "5.6.2",
+      "regex": "2026.4.4",
+      "langchain-huggingface": "1.2.2",
+      "chromadb": "1.5.8",
+      "langchain": "1.2.15",
+      "langchain-community": "0.4.1",
+      "langchain-core": "1.3.2",
+      "langchain-openai": "1.2.1",
+      "langchain-chroma": "1.1.0"
+    }
+  },
+  "nativeStageOrRagAcceptance": false
+}

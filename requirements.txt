@@ -1,15 +1,13 @@
-# Shared CPU embedding/vector dependencies for Data Vault AI services.
-# These packages are intentionally centralized here so rag-agent, sql-agent,
-# and vectorization-service-cpu can inherit this image without reinstalling the
-# heavy embedding stack on every app build.
+# Observed deployed direct CPU ML versions; qualify transitive resolution per image.
+# The immutable published index, not cpu-latest, identifies accepted dependencies.
 
-sentence-transformers>=3.4.1
-transformers>=4.56.0
-regex>=2025.10.22
-langchain-huggingface>=0.1.2
-chromadb>=0.5.0
-langchain>=0.3.0
-langchain-community>=0.3.0
-langchain-core>=0.3.0
-langchain-openai>=0.2.0
-langchain-chroma>=0.1.4
+sentence-transformers==5.6.0
+transformers==5.6.2
+regex==2026.4.4
+langchain-huggingface==1.2.2
+chromadb==1.5.8
+langchain==1.2.15
+langchain-community==0.4.1
+langchain-core==1.3.2
+langchain-openai==1.2.1
+langchain-chroma==1.1.0
